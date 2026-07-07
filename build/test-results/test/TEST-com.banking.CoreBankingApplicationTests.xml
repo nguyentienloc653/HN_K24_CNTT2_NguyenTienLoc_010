@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.banking.CoreBankingApplicationTests" tests="1" skipped="0" failures="0" errors="0" timestamp="2026-07-07T06:43:22" hostname="DESKTOP-750M4LN" time="0.534">
+  <properties/>
+  <testcase name="contextLoads()" classname="com.banking.CoreBankingApplicationTests" time="0.534"/>
+  <system-out><![CDATA[13:43:16.158 [Test worker] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [com.banking.CoreBankingApplicationTests]: CoreBankingApplicationTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+13:43:16.286 [Test worker] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration com.banking.CoreBankingApplication for test class com.banking.CoreBankingApplicationTests
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+ :: Spring Boot ::                (v3.2.4)
+
+2026-07-07T13:43:16.825+07:00  INFO 13768 --- [core-banking] [    Test worker] c.banking.CoreBankingApplicationTests    : Starting CoreBankingApplicationTests using Java 17.0.12 with PID 13768 (started by Loc Nguyen in D:\BaiTapBenRIKKEIEDU\AI\HN_K24_NguyenTienLoc_010)
+2026-07-07T13:43:16.830+07:00  INFO 13768 --- [core-banking] [    Test worker] c.banking.CoreBankingApplicationTests    : No active profile set, falling back to 1 default profile: "default"
+2026-07-07T13:43:17.868+07:00  INFO 13768 --- [core-banking] [    Test worker] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-07-07T13:43:17.958+07:00  INFO 13768 --- [core-banking] [    Test worker] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 75 ms. Found 2 JPA repository interfaces.
+2026-07-07T13:43:18.670+07:00  INFO 13768 --- [core-banking] [    Test worker] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-07-07T13:43:18.759+07:00  INFO 13768 --- [core-banking] [    Test worker] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.4.4.Final
+2026-07-07T13:43:18.817+07:00  INFO 13768 --- [core-banking] [    Test worker] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-07-07T13:43:19.222+07:00  INFO 13768 --- [core-banking] [    Test worker] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-07-07T13:43:19.271+07:00  INFO 13768 --- [core-banking] [    Test worker] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-07-07T13:43:19.756+07:00  INFO 13768 --- [core-banking] [    Test worker] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@45fb2354
+2026-07-07T13:43:19.756+07:00  INFO 13768 --- [core-banking] [    Test worker] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-07-07T13:43:20.959+07:00  INFO 13768 --- [core-banking] [    Test worker] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-07-07T13:43:21.042+07:00  INFO 13768 --- [core-banking] [    Test worker] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-07-07T13:43:21.635+07:00  WARN 13768 --- [core-banking] [    Test worker] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-07-07T13:43:22.044+07:00  INFO 13768 --- [core-banking] [    Test worker] o.s.s.web.DefaultSecurityFilterChain     : Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@63024843, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@53ce27fa, org.springframework.security.web.context.SecurityContextHolderFilter@16a78700, org.springframework.security.web.header.HeaderWriterFilter@7c0ecdbf, org.springframework.web.filter.CorsFilter@7ceb7a60, org.springframework.security.web.authentication.logout.LogoutFilter@7c6557da, com.banking.security.jwt.JwtAuthenticationFilter@1a59500b, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@3ad80206, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@2b4675db, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@1ab780fd, org.springframework.security.web.session.SessionManagementFilter@6c427386, org.springframework.security.web.access.ExceptionTranslationFilter@62682ece, org.springframework.security.web.access.intercept.AuthorizationFilter@586af46]
+2026-07-07T13:43:22.477+07:00  INFO 13768 --- [core-banking] [    Test worker] c.banking.CoreBankingApplicationTests    : Started CoreBankingApplicationTests in 5.917 seconds (process running for 7.379)
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
